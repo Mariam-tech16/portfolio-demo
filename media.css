@@ -1,0 +1,69 @@
+/* small */
+@media screen and (max-width: 600px) {
+    /* .hi {
+        font-size: 26px;
+    }
+
+    .hi::after {
+        font-size: 18px;
+    }
+
+    .pep::after {
+        bottom: -13px;
+        left: 45%;
+    }
+
+    .circle i {
+        transition: none;
+    }
+
+    .inners::after {
+        bottom: 44%;
+        left: 40%;
+
+    }
+
+    .innerss::after {
+        bottom: 44%;
+        left: 40%;
+    }
+
+    .button {
+        left: 23%;
+        bottom: 10px;
+        width: 150px;
+        height: 40px;
+    }
+
+    .texttt::after {
+        bottom: -8px;
+        left: 0px;
+    }
+
+    .back3 {
+        height: 100%
+    }
+
+    .contains {
+        padding: 1rem
+    }
+
+    .contain1 {
+        padding: 0.5rem
+    } */
+
+
+
+}
+
+/* medium */
+@media screen and (min-width: 768px) and (max-width:921px) {}
+
+/* large */
+@media (min-width: 992px) {}
+
+/* xlarge */
+@media (min-width: 1200px) {}
+
+/* xx-large */
+@media (min-width: 1400px) {}

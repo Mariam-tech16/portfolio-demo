@@ -1,0 +1,648 @@
+.dropdown:hover>.dropdown-menu {
+    display: block;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #4e4e4e;
+}
+:root {
+    --colorblue: #0078ff;
+    --colorblack: #1e1e1e;
+}
+
+.nav-link {
+    color: white;
+    position: relative;
+    margin-right: 15px;
+}
+
+
+.nav-link::before {
+    content: "";
+    height: 2px;
+    width: 0%;
+    background-color: white;
+    position: absolute;
+    left: 0px;
+    top: 40px;
+    transition: width 0.3s;
+    padding-top: 2px;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.nav-link:hover::before {
+    color: white;
+    width: 90%;
+}
+
+.navbar {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.navnav,
+.navnav:hover {
+    color: var(--colorblack);
+}
+
+.background {
+    background-image: url(images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hi {
+    position: relative;
+    bottom: 58%;
+    left: -1%;
+    font-size: 70px;
+}
+
+.hi::after {
+    content: "";
+    font-size: 45px;
+    position: absolute;
+    bottom: -100%;
+    left: 38%;
+    animation: typing infinite 6s;
+}
+
+@keyframes typing {
+    0% {
+        content: "D";
+    }
+
+    3% {
+        content: "De";
+    }
+
+    5% {
+        content: "Dev";
+    }
+
+    7% {
+        content: "Deve";
+    }
+
+    9% {
+        content: "Devel";
+    }
+
+    12% {
+        content: "Develo";
+    }
+
+    15% {
+        content: "Develop";
+    }
+
+    18% {
+        content: "Developer";
+    }
+
+    21% {
+        content: "Develop";
+    }
+
+    22% {
+        content: "Develo";
+    }
+
+    23% {
+        content: "Devel";
+    }
+
+    24% {
+        content: "Deve";
+    }
+
+    25% {
+        content: "Dev";
+    }
+
+    27% {
+        content: "De";
+    }
+
+    30% {
+        content: "Des";
+    }
+
+    33% {
+        content: "Desi";
+    }
+
+    36% {
+        content: "Desig";
+    }
+
+    39% {
+        content: "Design";
+    }
+
+    42% {
+        content: "Designe";
+    }
+
+    45% {
+        content: "Designer";
+    }
+
+    46% {
+        content: "Designe";
+    }
+
+    47% {
+        content: "Design";
+    }
+
+    48% {
+        content: "Desig";
+    }
+
+    49% {
+        content: "Desi";
+    }
+
+    50% {
+        content: "Des";
+    }
+
+    51% {
+        content: "De";
+    }
+
+    52% {
+        content: "D";
+    }
+
+    53% {
+        content: "";
+    }
+
+    54% {
+        content: "F";
+    }
+
+    57% {
+        content: "Fr";
+    }
+
+    60% {
+        content: "Fre";
+    }
+
+    63% {
+        content: "Free";
+    }
+
+    69% {
+        content: "Freel";
+    }
+
+    72% {
+        content: "Freela";
+    }
+
+    75% {
+        content: "Freelan";
+    }
+
+    78% {
+        content: "Freelanc";
+    }
+
+    81% {
+        content: "Freelance";
+    }
+
+    84% {
+        content: "Freelancer";
+    }
+
+    86% {
+        content: "Freelance";
+    }
+
+    87% {
+        content: "Freelanc";
+    }
+
+    88% {
+        content: "Freelan";
+    }
+
+    89% {
+        content: "Freela";
+    }
+
+    90% {
+        content: "Freel";
+    }
+
+    91% {
+        content: "Free";
+    }
+
+    92% {
+        content: "Fre";
+    }
+
+    93% {
+        content: "Fr";
+    }
+
+    94% {
+        content: "F";
+    }
+
+    95% {
+        content: "";
+    }
+
+}
+
+.title-s {
+    font-weight: 600;
+    color: var(--colorblack);
+    font-size: 1.1rem;
+}
+
+.s-title {
+    color: var(--colorblack);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.progresss .progress .progress-bar {
+    background-color: var(--colorblue);
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+.progresss .progress {
+    background-color: #cde1f8;
+    margin: 0.5rem 0 1.2rem 0;
+    border-radius: 0;
+    height: 0.7rem;
+}
+
+.contain1 {
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    background-color: white;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+    padding: 4rem;
+}
+
+#about .aboutimg {
+    margin-bottom: 2rem;
+}
+
+
+.title-l {
+    position: relative;
+    color: var(--colorblack);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.title-l::before {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background-color: var(--colorblue);
+    position: absolute;
+    bottom: 0px;
+    left: 0px
+}
+
+.pep {
+    position: relative;
+}
+
+.pep::after {
+    content: "";
+    width: 40px;
+    height: 5px;
+    background-color: var(--colorblue);
+    position: absolute;
+    bottom: -20px;
+    left: 49%
+}
+
+.serv {
+    padding-bottom: 5rem;
+}
+
+.inner {
+    background-color: #fff;
+    padding: 2.5rem 1.3rem;
+    text-align: center;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px var(--colorblue);
+    margin: auto;
+    margin-bottom: 20px;
+    transition: all 0.5s ease;
+}
+
+.circle i {
+    font-size: 40px;
+    color: var(--colorblack);
+    padding: 30px;
+    transition: all 0.5s ease;
+}
+
+.inner:hover .circle {
+    background-color: var(--colorblue);
+    box-shadow: 0 0 0 10px #cde1f8;
+
+}
+
+.inner:hover i,
+.description {
+    color: white;
+}
+
+
+.background2 {
+    background-image: url(images/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 50vh;
+}
+
+.layer2 {
+    width: 100%;
+    height: 100%;
+    background-color: #0077ffa4;
+}
+
+.circle2 i {
+    color: white;
+    font-size: 32px;
+    padding: 15px;
+}
+
+.circle2 {
+    padding-bottom: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #cde1f8;
+    margin: auto;
+}
+
+.texta {
+    font-size: 2rem;
+}
+
+.texta .fo {
+    font-size: 1rem
+}
+
+
+.inner1 {
+    background-color: #fff;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    transition: 2s ease;
+    /* overflow: hidden; */
+}
+
+.portfolio span {
+    color: var(--colorblue);
+}
+
+.portfolio i {
+    bottom: 15px;
+    right: 21px;
+    font-size: 24px;
+    color: var(--colorblue);
+}
+
+.inner1:hover img {
+    transform: scale(1.2);
+}
+
+.inner1 img {
+    transition: transform 0.5s;
+}
+
+.backgroundslider {
+    background-image: url(images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 70vh
+}
+
+.layers {
+    background-color: #0077ffa4;
+}
+
+.texttest h5 {
+    color: #fff;
+    font-weight: 600;
+    margin: 1rem 0;
+    font-size: 1.4rem;
+}
+
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.inners,
+.innerss {
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+    border: solid 1px rgba(0, 0, 0, 0.175);
+    position: relative;
+}
+
+.inners::after {
+    content: "TRAVEL";
+    font-size: 12px;
+    padding-left: 10px;
+    padding-top: 4px;
+    color: white;
+    width: 60px;
+    height: 25px;
+    background-color: var(--colorblue);
+    position: absolute;
+    bottom: 41%;
+    left: 40%;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.blogp {
+    color: var(--colorblack);
+    font-size: 14px;
+}
+
+.blogp img {
+    width: 32px;
+}
+
+.divkber {
+    background-color: rgba(33, 37, 41, 0.03);
+}
+
+
+.inny h5,
+.divkber a {
+    color: var(--colorblack);
+    transition: all 1s;
+    cursor: pointer;
+}
+
+.inny h5:hover,
+.divkber a:hover {
+    color: var(--colorblue);
+}
+
+.innerss::after {
+    content: "WEB-DESIGN";
+    font-size: 12px;
+    padding-left: 10px;
+    padding-top: 4px;
+    color: white;
+    width: 90px;
+    height: 25px;
+    background-color: var(--colorblue);
+    position: absolute;
+    bottom: 41%;
+    left: 40%;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.back3 {
+    background-image: linear-gradient(#0077ffa4, #0077ffa4), url(images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.contains{padding: 3rem;}
+.lastsec {
+    margin-top: 8rem;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1)
+}
+
+.form-floating>.form-control {
+    height: 8rem
+}
+
+.button {
+    background-color: var(--colorblue);
+    color: white;
+    width: 170px;
+    height: 50px;
+    border-radius: 50px;
+    border: 5px solid transparent;
+    font-size: 18px;
+    position: relative;
+    left: 36%;
+    bottom: -7px;
+    transition: all 0.5s;
+
+}
+
+form {
+    margin-top: 15%;
+}
+
+.form-control {
+    border-radius: 0px;
+    padding: 10px 15px;
+}
+
+.button:hover {
+    background-color: #0077ffa4;
+    border-color: #cde1f8;
+}
+
+
+.texttt::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background-color: var(--colorblue);
+    position: absolute;
+    bottom: -20px;
+    left: 3px
+}
+
+.lead2 {
+    margin-top: 15%;
+}
+
+.listo i,
+svg {
+    color: var(--colorblue);
+
+}
+
+.iconia .dayraa {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 4px solid var(--colorblue);
+    margin: 3px;
+    transition: all 0.6s;
+}
+
+.iconia i {
+    color: black;
+    transition: all 0.7s;
+}
+
+.iconia i:hover {
+    color: white;
+}
+
+.iconia .dayraa:hover {
+    background-color: var(--colorblue);
+    border: 4px solid #cde1f8;
+}
+
+footer {
+    background-color: #0062d3
+}
+
+.lasta {
+    background-color: var(--colorblue);
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    right: 15px;
+    bottom: 15px;
+    text-decoration: none;
+    transition: all 0.5s
+}
